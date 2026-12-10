@@ -24,12 +24,27 @@
             border: 1px solid black;
             padding: 8px;
         }
+        .destaque {
+            background-color: blueviolet;
+        }
+        col.cnome {
+            background-color: blueviolet;
+        }
+        col.csexo {
+            background-color: blue;
+        }
     </style>
 </head>
 <body>
     <h1>Exercício de tabela</h1>
 
     <table>
+        <colgroup>
+            <col class="cnome">
+            <col class="csexo">
+            <col class="cidade">
+            <col class="cprof">
+        </colgroup>
         <caption>Cadastro</caption>
         <tr>
             <th scope="col">Nomes</th>
@@ -42,6 +57,30 @@
             <td>F</td>
             <td>25</td>
             <td>Jornalista</td>
+        </tr>
+        <tr>
+            <td>Chiubecst</td>
+            <td>M</td>
+            <td>20</td>
+            <td>Traficante</td>
+        </tr>
+        <tr>
+            <td>Alopesia</td>
+            <td>F</td>
+            <td>22</td>
+            <td>Agiota</td>
+        </tr>
+        <tr>
+            <td>Putsnitravs</td>
+            <td>M</td>
+            <td>29</td>
+            <td>Assaltante</td>
+        </tr>
+        <tr>
+            <td>Afligsrmina</td>
+            <td>F</td>
+            <td>34</td>
+            <td>Churrasqueira</td>
         </tr>
     </table>
 </body>
